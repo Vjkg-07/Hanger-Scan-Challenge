@@ -1,0 +1,24 @@
+{
+ "options": {
+  "Crane scanner + 1 AMR scanner": {
+   "n_amr": 1,
+   "cost_usd": 241380,
+   "time_min": 21.6,
+   "ground_min": 21.6
+  },
+  "Crane scanner + 2 AMR scanners": {
+   "n_amr": 2,
+   "cost_usd": 345380,
+   "time_min": 12.0,
+   "ground_min": 10.6
+  },
+  "Crane scanner + 3 AMR scanners": {
+   "n_amr": 3,
+   "cost_usd": 449380,
+   "time_min": 12.0,
+   "ground_min": 7.4
+  }
+ },
+ "chosen": 2,
+ "tag": "tls_full_g8"
+}

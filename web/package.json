@@ -1,0 +1,7 @@
+{
+  "name": "hangar-scan-web-sim",
+  "private": true,
+  "type": "module",
+  "description": "No dependencies. Local run: node src/cli.js ../input/b787_10.stl out",
+  "scripts": { "scan": "node src/cli.js ../input/b787_10.stl out" }
+}

@@ -1,0 +1,37 @@
+{
+  "_comment": "Sensor configuration for the Hangar Scan Challenge simulation. Values from the manufacturer's published specifications; simulation settings marked as such.",
+  "sensors": [
+    {
+      "id": "rtc300",
+      "make": "Leica Geosystems",
+      "model": "RTC300 terrestrial laser scanner",
+      "used_on": ["crane scanner head (inverted, 1 unit)", "MiR250 mast (1 per ground robot)"],
+      "datasheet": "https://atgusa.com/?p=18715",
+      "product_page": "https://leica-geosystems.com/products/laser-scanners/scanners",
+      "field_of_view_deg": {"horizontal": 360, "vertical": 300},
+      "range_m": {"min": 0.5, "max_spec": 85.0, "max_spec_albedo_pct": 3.5, "max_used_in_sim": 40.0},
+      "resolution": {"settings_mm_at_10m": [3, 6, 12, 25], "used_in_sim_mm_at_10m": 6, "angular_step_mrad": 0.6},
+      "noise": {
+        "range_noise_mm_at_10m": 0.2,
+        "range_noise_mm_at_50m": 0.4,
+        "range_accuracy": "1.2 mm + 10 ppm",
+        "angular_accuracy_arcsec": 10,
+        "point_accuracy_3d_mm": {"at_10m": 1.5, "at_50m": 3.8}
+      },
+      "speed_points_per_s": 1000000,
+      "weight_kg": 5.5,
+      "sim_settings": {
+        "full_dome_scan_s": 54,
+        "max_incidence_deg": 80,
+        "blind_cone_half_angle_deg": 30,
+        "per_scan_range_offset_sigma_mm": 0.6,
+        "registration_sigma": {"position_mm": 0.5, "rotation_urad": 35},
+        "crane_residual_sway_sigma_mm": 0.3
+      }
+    }
+  ],
+  "fiducials": {
+    "make": "Leica", "model": "GZT21 scanning target", "count": 24,
+    "placement": "fixed on floor, walls and catwalks; surveyed once at commissioning"
+  }
+}

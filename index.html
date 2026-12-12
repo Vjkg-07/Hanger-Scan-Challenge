@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hangar Scan Challenge: robotic laser-scanner simulation</title>
+<link rel="stylesheet" href="web/src/style.css">
+<script>
+window.addEventListener('error', function (e) { var m = document.getElementById('meshinfo'); if (m) m.textContent = 'Page error: ' + (e.message || (e.target && (e.target.src || e.target.href)) || 'unknown'); }, true);
+window.addEventListener('unhandledrejection', function (e) { var m = document.getElementById('meshinfo'); if (m) m.textContent = 'Page error: ' + (e.reason && e.reason.message || e.reason); });
+</script>
+<script type="importmap">
+{ "imports": {
+  "three": "./web/vendor/three/three.module.js",
+  "three/addons/": "./web/vendor/three/addons/"
+} }
+</script>
+</head>
+<body>
+<aside id="panel">
+  <h1>Hangar scan simulation</h1>
+  <p class="sub">Crane-hung Leica RTC300 plus RTC300s on MiR250 robots, registered to 24 fixed targets.</p>
+
+  <section>
+    <h2>1. Aircraft</h2>
+    <label class="file">Upload STL <input type="file" id="stl" accept=".stl"></label>
+    <button id="sample">Use the Boeing 787-10 sample</button>
+    <div id="meshinfo" class="muted">No aircraft loaded.</div>
+  </section>
+
+  <section>
+    <h2>2. Setup</h2>
+    <label>Ground robots <select id="robots"><option>1</option><option selected>2</option><option>3</option></select></label>
+    <label>Scoring samples <select id="samples"><option value="60000">60k (fast)</option><option value="200000" selected>200k</option><option value="600000">600k (slow)</option></select></label>
+  </section>
+
+  <section>
+    <h2>3. Run</h2>
+    <button id="live" class="primary" disabled>Run live</button>
+    <button id="bg" disabled>Run in background</button>
+    <div id="progress" class="muted"></div>
+    <div id="playback" hidden>
+      <button id="play">Pause</button>
+      <label>Speed <input type="range" id="speed" min="1" max="300" value="30"> <span id="speedv">30x</span></label>
+      <input type="range" id="scrub" min="0" max="1000" value="0">
+      <div id="clock" class="muted"></div>
+    </div>
+  </section>
+
+  <section id="metrics" hidden>
+    <h2>Results</h2>
+    <table id="mtable"></table>
+    <canvas id="covchart" width="300" height="120"></canvas>
+    <div class="row">
+      <button id="dlply">Download PLY</button>
+      <button id="dlhtml">Report (HTML)</button>
+      <button id="dljson">Report (JSON)</button>
+    </div>
+    <h3>Collision log</h3>
+    <ul id="collog" class="muted"></ul>
+  </section>
+
+  <section>
+    <h2>Show</h2>
+    <label><input type="checkbox" id="showMesh" checked> Aircraft</label>
+    <label><input type="checkbox" id="showCloud" checked> Scanned points</label>
+    <label><input type="checkbox" id="showPaths" checked> Robot paths</label>
+    <label><input type="checkbox" id="showFov" checked> Scanner field of view</label>
+    <label><input type="checkbox" id="showFid" checked> Targets and sight lines</label>
+  </section>
+</aside>
+<main id="view"></main>
+<script type="module" src="web/src/app.js?v=5"></script>
+</body>
+</html>

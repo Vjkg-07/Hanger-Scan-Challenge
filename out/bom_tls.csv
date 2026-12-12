@@ -1,0 +1,15 @@
+Item,Make / model,Qty,Unit price (USD),Extended (USD),Price basis,Source or basis of estimate
+rtc,"Leica RTC300 terrestrial laser scanner (1 M pts/s, 1.5 mm 3D @ 10 m)",3,46000,138000,list,"shop.leica-geosystems.com, Leica RTC Series USD 46,000 (stored copy Dec 11 2026; box lists RTC300). Specs: Leica RTC series data (atgusa.com)"
+crane_kit,"Crane automation retrofit: remote PLC interface, encoders on bridge/trolley/hoist, slow-speed VFD",1,35000,35000,estimate,Uses the hangar's existing crane; estimate
+crane_head,"Inverted scanner head hung below the crane hook: own cable winch (to 3 m), sway damper with tag lines, power and data",1,10000,10000,estimate,Estimate
+amr,MiR250 autonomous mobile robot (250 kg payload),2,45000,90000,estimate,No public price; MiR/Teradyne quote
+mast,AMR scanner mast and quick-release scanner mount (1.0 to 1.8 m),2,4000,8000,estimate,Estimate
+robot_pc,"On-robot industrial PC (scan control, Wi-Fi client)",3,3000,9000,estimate,Estimate
+dock,Autonomous charging dock per AMR,2,6000,12000,estimate,Estimate
+targets,"Leica GZT21 scanning targets, 24 fixed on floor, walls and catwalks",24,470,11280,list,"shop.leica-geosystems.com, USD 470 each (stored copy Dec 11 2026)"
+target_mounts,Fixed target mounts and survey of the target network at commissioning,1,4000,4000,estimate,Estimate
+register,"Leica Cyclone REGISTER 360 PLUS, 1-year subscription (target registration, automation)",1,5100,5100,list,"shop.leica-geosystems.com, USD 5,100 (stored copy Dec 11 2026)"
+workstation,"Processing workstation (GPU, 128 GB RAM)",1,9000,9000,estimate,Estimate
+wifi,Industrial Wi-Fi 6E: 4 access points plus clients,1,6000,6000,estimate,Estimate
+safety,"Hangar access interlocks, beacons and e-stops",1,8000,8000,estimate,Estimate
+,Total,,,345380,,

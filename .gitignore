@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+out/state_*.npz
+out/*smoke*
+out/*tls_s_*
+out/scan_full*.ply
+out/scan_tls_full.ply
+out_web/
+web/out_test/
+web/out_full/*.ply
