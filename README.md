@@ -16,7 +16,7 @@ A robot-only system that scans a whole aircraft in a hangar in about 10 minutes,
 | Hardware cost | $345,380 | $345,380 |
 | Collisions | 0 | |
 
-The bill of materials and write-up are in `out/Hangar_Scan_BOM_Writeup_v1.0.pdf`. The sensor configuration is `sensors.json`.
+The bill of materials and write-up are in `out/Hangar_Scan_BOM_and_Writeup.pdf`. The sensor configuration is `sensors.json`.
 
 ## 1. Live simulation (browser, no install)
 
@@ -50,7 +50,7 @@ Writes `scan.ply`, `report.json` and `report.html`. A run takes about 30 to 60 s
     python3 tls.py --samples 1000000 --plan_samples 150000 --min_gain 0.008 --tag tls_full_g8   # plan, scan, score, PLY
     python3 pricing_tls.py                       # BOM and cost against time for 1 to 3 robots
     python3 report_tls.py                        # charts
-    python3 make_doc_tls.py --version v1.0       # BOM and write-up (MD, DOCX, PDF; needs pandoc and LibreOffice)
+    python3 make_doc_tls.py                      # BOM and write-up (MD, DOCX, PDF; needs pandoc and LibreOffice)
 
 ## How the simulation works
 
