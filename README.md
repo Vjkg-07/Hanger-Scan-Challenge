@@ -6,15 +6,17 @@ A robot-only system that scans a whole aircraft in a hangar in about 10 minutes,
 - **Ground robots (underside):** two MiR250 autonomous mobile robots, each with a mast carrying a Leica RTC300 at 1.0 or 1.8 m.
 - **Fiducials:** 24 fixed Leica GZT21 targets. Every scan is placed in the hangar frame from the targets it sees, so there is no drift between scans.
 
-| Measure (Boeing 787-10) | Live simulation, mean of 5 runs | Reference model |
-|---|---|---|
-| Coverage within 100 mm | 98.8% | 99.2% |
-| Coverage within 3 mm | 72.4% | 77.4% |
-| RMS point error | 0.87 mm | 0.88 mm |
-| Coverage to accuracy ratio | 114 | 112 |
-| Time to full scan | 10.3 min | 12.0 min |
-| Hardware cost | $345,380 | $345,380 |
-| Collisions | 0 | |
+Simulation results, averaged over five runs on the Boeing 787-10:
+
+| Measure | Simulation results |
+|---|---|
+| Coverage within 100 mm | 98.8% |
+| Coverage within 3 mm | 72.4% |
+| RMS point error | 0.87 mm |
+| Coverage to accuracy ratio | 114 |
+| Time to full scan | 10.3 min |
+| Hardware cost | $345,380 |
+| Collisions | 0 |
 
 The bill of materials and write-up are in `out/Hangar_Scan_BOM_and_Writeup.pdf`. The sensor configuration is `sensors.json`.
 
